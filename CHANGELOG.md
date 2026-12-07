@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.3
+
+- Merge the security fixes released on `main` on 21 November 2026:
+  `EEGDashTaggerClient` sends `TAGGER_API_KEY` as `X-API-Key`, batch cache
+  lookups share the per-dataset error policy, dataset ids are quoted in read
+  URLs, and dependency floors patch known vulnerabilities in locked packages.
+- Require Python 3.11.5 or later. Add the OSV dependency scan workflow.
+- Remove the obsolete `setup.py`; `pyproject.toml` is the only build configuration.
+- The prompt, 15 examples, vocabulary and labelling policy are unchanged from 0.1.2.
+
 ## 0.1.2 — release candidate
 
 - Map MCI and mild cognitive impairment to `Other clinical`, not `Dementia`.

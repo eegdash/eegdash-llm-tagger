@@ -10,7 +10,7 @@ clinical cohort.
 
 ## Installation
 
-Python 3.11 or later is required. A normal installation includes the prompt,
+Python 3.11.5 or later is required. A normal installation includes the prompt,
 15 labelled examples and the three command-line entry points:
 
 ```bash
@@ -27,7 +27,7 @@ implied by these source-install instructions. Building a wheel uses the single
 ```bash
 python -m pip install build
 python -m build
-python -m pip install dist/eegdash_tagger-0.1.2-py3-none-any.whl
+python -m pip install dist/eegdash_tagger-0.1.3-py3-none-any.whl
 ```
 
 Git and network access are needed by the remote scraping tools. A model endpoint
@@ -56,7 +56,8 @@ Set `OPENROUTER_API_KEY` or `LLM_API_KEY` in the process environment. To load a 
 `.env` file explicitly, call `dotenv.load_dotenv()` before constructing the tagger.
 `LLM_API_BASE` selects another OpenAI-compatible chat endpoint; it is read when
 an instance is constructed. `LLM_TIMEOUT` controls the HTTP timeout in seconds
-(default 300). `max_tokens` defaults to 4,000. Endpoint/model capabilities differ;
+(default 300). `max_tokens` defaults to 4,000. `EEGDashTaggerClient`, the client for
+the eegdash-llm-api service, sends `TAGGER_API_KEY` as the `X-API-Key` header. Endpoint/model capabilities differ;
 JSON-mode rejection and authentication failures are errors, not successful tags.
 
 `tag()` and `tag_with_details()` raise `TaggingError` on HTTP/transport failures,
