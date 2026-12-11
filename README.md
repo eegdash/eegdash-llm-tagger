@@ -182,6 +182,14 @@ abstention, malformed-output failure, and CSV dry-run/update behavior on tempora
 fixtures. The GitHub Actions workflow is configured to run unit and wheel checks on Linux/Python 3.11–3.13.
 Test coverage is a measure of exercised code, not evidence of annotation accuracy.
 
+## Human reference labels
+
+[Download the reference-label CSV and read its annotation guide](data/reference_labels/README.md).
+The table contains the 190 datasets with manual NEMAR audit labels and the
+EEGDash values used in the tagger paper, with provenance and reuse terms.
+The older `ground-truth-data/dataset_summary.csv` contains automated catalogue
+labels from April 2026.
+
 ## Development and support
 
 The vocabulary, prompt and examples must remain consistent; the tests check
