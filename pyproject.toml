@@ -3,7 +3,7 @@ name = "eegdash-tagger"
 version = "0.1.3"
 description = "Automatic tagging of EEG datasets using LLM-based predictions"
 readme = "README.md"
-license = "MIT"
+license = "BSD-3-Clause"
 license-files = ["LICENSE"]
 authors = [{ name = "Kuntal Kokate" }]
 requires-python = ">=3.11.5"

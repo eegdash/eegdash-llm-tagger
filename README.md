@@ -201,10 +201,10 @@ time. See `CHANGELOG.md` for the behavior changes in this release candidate.
 ## Licence
 
 The original software and documentation in this repository are available under
-the [MIT licence](LICENSE), copyright (c) 2026 EEGDash contributors.
+the [BSD 3-Clause licence](LICENSE), copyright (c) 2026 EEGDash contributors.
 
 Third-party dependencies retain their own licences. Dataset metadata and
 documentation, including source material reproduced in the bundled few-shot
 examples and ground-truth tables, retain their original rights and licence
-terms. The MIT licence does not relicense those materials; consult the source
+terms. The BSD licence does not relicense those materials; consult the source
 dataset's licence and attribution requirements before reusing them.

@@ -8,6 +8,7 @@
   URLs, and dependency floors patch known vulnerabilities in locked packages.
 - Require Python 3.11.5 or later. Add the OSV dependency scan workflow.
 - Remove the obsolete `setup.py`; `pyproject.toml` is the only build configuration.
+- License the code under BSD-3-Clause, as EEGDash does, instead of MIT.
 - The prompt, 15 examples, vocabulary and labelling policy are unchanged from 0.1.2.
 
 ## 0.1.2 — release candidate
